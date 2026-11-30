@@ -1,12 +1,15 @@
 {
   "_metadata": {
-    "schema_version": "1.0",
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation-ancestors.schema.json",
     "generated_at": "2026-10-02T13:27:10Z",
     "model": "claude-opus-5-5",
     "prompt_version": "interpretation-ancestors-v1",
-    "source_commit": "9ef9752",
+    "source_commit": "9ef9752b061638683c1f9e1e180e3688e17827af",
     "generation_method": "hierarchical",
-    "scope": "Ancestors above item level for the Prologus (jm12w4-d1e68), Distinctio 37 (jm12w4-d1e1924), and the whole work (jm12w4, partial)."
+    "scope": "Ancestors above item level for the Prologus (jm12w4-d1e68), Distinctio 37 (jm12w4-d1e1924), and the whole work (jm12w4, partial).",
+    "source_structure": "/scta-projectfiles/jm12w4.xml",
+    "structure_commit": "dd2fb658a9be217586e8a5e1dc30e090ae83adc5"
   },
   "jm12w4-d1e68": {
     "summary": "The prologue to Book I of John Mair's Sentences commentary (Redactio A) is a sustained inquiry into the epistemic status of faith and theology. After a prooemium that frames the work as a defence of the faith following Lombard and announces seven questions, Mair first explains how a wayfarer acquires faith: neither demonstration, topical argument, infused faith, nor the will alone suffices, but a motive of credibility (argument or testimony) joined with pious affection, a free act of will, which is why faith falls under precept and can merit. He then grounds this in an account of cognition: mental propositions are composed of subject, copula, and predicate cognitions, and judgment is distinct from, though itself a kind of, apprehension. Evident cognition is fearless true assent caused by necessitating principles; the will cannot overturn first principles, and the wayfarer can have evident knowledge of many theological truths (as philosophers knew God exists) but not of the mysteries of the Trinity, Incarnation, or Eucharist. Since the principles of theology are the truths of Scripture, held by faith, theological discourse yields faith rather than science, and theology is not a science subalternated to the knowledge of God and the blessed. Faith and science about the same conclusion are incompatible as acts (science displaces acquired faith but not infused faith), and opinion's 'fear' is its removability by contrary reasons. Taken strictly theology is neither a speculative nor a practical science; taken collectively it is practical because its principal part directs charity. Finally, the conclusion, its terms, and the things signified are all objects of science and faith, a science is unified by order to a subject of attribution, and God as God is the subject of theology. Throughout, Mair treats many scholastic disputes as verbal, engages Scotus, Aureol, d'Ailly, Holcot, Gerson, and Buridan, and appeals frequently to God's absolute power to test the separability of cognitive acts.",
@@ -40,7 +43,7 @@
       "divine absolute power"
     ],
     "_metadata": {
-      "level": "prologus",
+      "level": "prologue",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "jm12w4-e3ad4g",
@@ -56,7 +59,7 @@
       "model": "claude-opus-5-5",
       "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-02T13:27:10Z",
-      "source_commit": "9ef9752",
+      "source_commit": "9ef9752b061638683c1f9e1e180e3688e17827af",
       "source_structure": "~/Projects/scta/scta-projectfiles/jm12w4.xml"
     }
   },
@@ -78,7 +81,7 @@
       "theological method"
     ],
     "_metadata": {
-      "level": "distinctio",
+      "level": "distinction",
       "generation_method": "descendant_summaries",
       "input_ids": [
         "jm12w4-e64517"
@@ -87,7 +90,7 @@
       "model": "claude-opus-5-5",
       "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-02T13:27:10Z",
-      "source_commit": "9ef9752",
+      "source_commit": "9ef9752b061638683c1f9e1e180e3688e17827af",
       "source_structure": "~/Projects/scta/scta-projectfiles/jm12w4.xml"
     }
   },
@@ -121,7 +124,7 @@
       "model": "claude-opus-5-5",
       "prompt_version": "interpretation-ancestors-v1",
       "generated_at": "2026-10-02T13:27:10Z",
-      "source_commit": "9ef9752",
+      "source_commit": "9ef9752b061638683c1f9e1e180e3688e17827af",
       "source_structure": "~/Projects/scta/scta-projectfiles/jm12w4.xml"
     }
   }
